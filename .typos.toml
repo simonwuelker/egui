@@ -6,6 +6,7 @@
 ime = "ime"       # Input Method Editor
 nknown = "nknown" # part of @55nknown username
 ro = "ro"         # read-only, also part of the username @Phen-Ro
+typ = "typ"       # Part of public API in "WidgetInfo", would require a breaking change to fix
 
 # I mistype these so often
 tesalator = "tessellator"
